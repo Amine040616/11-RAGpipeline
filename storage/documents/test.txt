@@ -1,0 +1,5 @@
+FAISS is a library for efficient similarity search and clustering of dense vectors.
+
+Retrieval-Augmented Generation combines information retrieval and large language models.
+
+Groq provides high-speed inference for LLM applications.

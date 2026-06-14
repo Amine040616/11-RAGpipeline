@@ -1,0 +1,12 @@
+[
+    {
+        "query": "What is FAISS used for?",
+        "expected_chunks": [1, 2, 3],
+        "expected_answer_keywords": ["vector", "similarity", "search"]
+    },
+    {
+        "query": "What is RAG?",
+        "expected_chunks": [4, 5],
+        "expected_answer_keywords": ["retrieval", "generation"]
+    }
+]

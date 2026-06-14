@@ -1,0 +1,29 @@
+Amika04062016
+
+Tests : 
+TEST A — Exact Match
+Request
+{
+  "query": "FAISS",
+  "debug": true
+}
+
+TEST B — Semantic Match
+Request
+{
+  "query": "vector search library",
+  "debug": true
+}
+
+TEST C — Full RAG reasoning
+Request
+{
+  "query": "what is retrieval augmented generation",
+  "debug": true
+}
+
+
+tasklist | findstr python
+taskkill /F /PID 13248
+
+uvicorn app:app --reload
